@@ -2,6 +2,8 @@
 
 StarmyWatch helps developers inspect repository findings and verify proposed fixes. Try the [public inventory demo](https://merryhacks-nightshift.embarko.app) without an account. In Studio, choose **Run verified DeepSeek patch** for a fresh benchmark or **Try a broken patch** to see the gate reject a change that loses duplicate SKU matches. Live generation on the shared demo is reserved for the presenter.
 
+[Read the full setup guide](docs/SETUP.md) for Tirion, Omega, credentials, deployment, and alternatives.
+
 ## Run locally
 
 Install Git and Node.js 22.18 or later, then run:
