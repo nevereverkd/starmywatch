@@ -1,0 +1,30 @@
+{
+  "recordedAt": "2026-12-27T08:03:28.740613+00:00",
+  "commit": "8fa2e249ef60787a99f8f527eff6b34764add32b",
+  "pullRequest": "https://github.com/nevereverkd/vibe_to_production/pull/4",
+  "finding": {
+    "id": "88fe8112bfe000a3",
+    "type": "performance",
+    "rule": "nested-loop",
+    "title": "Review nested loop",
+    "file": "src/pricing.ts",
+    "line": 12,
+    "severity": "low",
+    "confidence": 0.5,
+    "evidence": "A loop appears inside another loop.",
+    "recommendation": "Measure runtime on representative inputs before changing the algorithm."
+  },
+  "checks": {
+    "typecheck": "passed",
+    "pricingTest": "passed",
+    "matchingBehavior": "passed"
+  },
+  "benchmark": {
+    "items": 6000,
+    "skus": 3000,
+    "baselineMs": 37.21262499999989,
+    "candidateMs": 0.22191600000019207,
+    "improvementPercent": 99.40365400183354,
+    "minimumImprovementPercent": 10
+  }
+}

@@ -1,0 +1,7 @@
+# Scanner test data. Tests copy this text to a temporary checkout for parsing.
+from flask import Flask, request
+app = Flask(__name__)
+@app.post("/submit")
+def submit():
+    payload = request.get_json()
+    return {"result": payload}

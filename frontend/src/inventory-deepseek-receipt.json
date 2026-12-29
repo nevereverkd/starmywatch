@@ -1,0 +1,50 @@
+{
+  "target": "inventory-app",
+  "baselineCommit": "e7f72c2ca70c2a7a40132c333c6419c1b3d93850",
+  "finding": {
+    "id": "88fe8112bfe000a3",
+    "type": "performance",
+    "rule": "nested-loop",
+    "title": "Review nested loop",
+    "file": "src/pricing.ts",
+    "line": 12,
+    "severity": "low",
+    "confidence": 0.5,
+    "evidence": "A loop appears inside another loop.",
+    "recommendation": "Measure runtime on representative inputs before changing the algorithm."
+  },
+  "candidateSource": "supplied candidate file",
+  "checks": {
+    "typecheck": "passed",
+    "pricingTest": "passed",
+    "matchingBehavior": "passed"
+  },
+  "benchmark": {
+    "items": 6000,
+    "skus": 3000,
+    "baselineMs": 38.00562500000001,
+    "candidateMs": 0.20879100000001927,
+    "beforeTimes": [
+      37.31941699999993,
+      38.08999999999992,
+      38.00562500000001,
+      38.02708299999995,
+      37.97691699999996,
+      37.95112500000005,
+      38.14766700000018
+    ],
+    "afterTimes": [
+      0.31999999999993634,
+      0.3120000000001255,
+      0.2614579999999478,
+      0.20879100000001927,
+      0.19499999999993634,
+      0.16404099999999744,
+      0.18000000000006366
+    ],
+    "improvementPercent": 99.4506313210215,
+    "minimumImprovementPercent": 10,
+    "passed": true
+  },
+  "qualityGate": "passed"
+}
